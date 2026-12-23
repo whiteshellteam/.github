@@ -1,1 +1,1 @@
-![WhiteShell](profile/whiteshell-banner.svg)
+![WhiteShell](https://raw.githubusercontent.com/whiteshellteam/.github/main/profile/whiteshell-banner.svg)
