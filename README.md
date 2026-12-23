@@ -1,0 +1,2 @@
+# .github
+WhiteShell organization profile
