@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#16a7bd"/>
-      <stop offset="0.55" stop-color="#127fc4"/>
-      <stop offset="1" stop-color="#0b5ab4"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#16a6ba"/>
+      <stop offset="0.5" stop-color="#1085c3"/>
+      <stop offset="1" stop-color="#0a55b0"/>
     </linearGradient>
     <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0d8eae"/>
-      <stop offset="1" stop-color="#0a4f9e"/>
+      <stop offset="0" stop-color="#0c93b2" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#074c98" stop-opacity="0.9"/>
     </linearGradient>
   </defs>
   <rect width="1280" height="360" fill="url(#bg)"/>
-  <path d="M0 300 C220 260 400 345 650 305 C900 265 1080 330 1280 285 L1280 360 L0 360 Z" fill="url(#wave)" opacity="0.75"/>
-  <text x="640" y="218" text-anchor="middle" fill="#ffffff"
-        font-family="Arial, Helvetica, sans-serif" font-size="168" font-weight="800" letter-spacing="4">WhiteShell</text>
+  <path d="M0 296 C210 274 420 340 650 306 C885 271 1060 326 1280 286 L1280 360 L0 360 Z" fill="url(#wave)"/>
+  <text x="640" y="228" text-anchor="middle" fill="#ffffff"
+        font-family="Arial, Helvetica, sans-serif" font-size="188" font-weight="800" letter-spacing="2">WhiteShell</text>
 </svg>
